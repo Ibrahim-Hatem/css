@@ -1,0 +1,115 @@
+*{
+    margin: 5;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bg {
+    background-image: url('hema.jpeg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(3px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 130%;
+    z-index: -1;
+}
+.signature {
+    text-align: center;
+    color: #aaa;
+    font-size: 14px;
+    margin-top: 40px;
+    letter-spacing: 1px;
+    font-weight: 300;
+    transition: .3s;
+}
+
+.signature span {
+    color: rgb(27, 26, 27);  
+    font-weight: 600;
+    transition: .3s;
+}
+
+
+.signature:hover {
+    color: #f51616;
+}
+
+.signature:hover span {
+    color: rgb(250, 142, 1);       
+    text-shadow: 0 0 10px rgb(151, 128, 22);
+}
+
+
+.sci{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.sci{
+    position: relative;
+    display: flex;
+
+}
+.sci li {
+    list-style: none;
+    margin: 8px;
+}
+.sci li a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    overflow: hidden;
+
+}
+
+.sci li a i{
+    font-size: 30px;
+    color: #666;
+    line-height: 40px;
+    transform: translateY(0);
+    transition: .5s;
+}
+.sci li:hover a i{
+    transform: translateY(-100%);
+
+}
+.sci li a i::after{
+   content: '';
+   position: absolute;
+   top: 0;
+   left: 0;
+   transform: translateY(100%)
+} 
+.sci li:nth-child(1) a i::after{
+    content: '\f39e';
+    color: blue;
+} 
+.sci li:nth-child(2) a i::after{
+    content: '\f232';
+    color: rgb(66, 226, 3);
+} 
+.sci li:nth-child(3) a i::after{
+    content: '\f16d';
+    color: rgb(168, 30, 106);
+} 
+.sci li:nth-child(4) a i::after{
+    content: '\f167';
+    color: rgb(255, 0, 0);
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+    
